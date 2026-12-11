@@ -16,7 +16,7 @@ export default function UserManagement() {
 
     return(
         <>
-        <div className="bg-gray-400 min-h-screen pb-2">
+        <div className="bg-gray-100 min-h-screen pb-2">
         <div className="bg-[darkgreen] h-30 flex items-center justify-center">
             <div className="flex flex-row items-center bg-white p-4 rounded-2xl gap-1">
                 <FaSchoolFlag className="text-2xl"/>

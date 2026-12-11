@@ -18,7 +18,7 @@ const student = [
         <>
             <div>
                 <div className="p-6 grid grid-cols-3 gap-4">
-                    <div className="rounded-lg p-2 flex flex-col justify-center items-center bg-[#00b982] shadow-[0_0_10px_rgba(0,0,0,0.15)]">
+                    <div className="rounded-lg p-2 flex flex-col justify-center items-center bg-green-400 shadow-[0_0_10px_rgba(0,0,0,0.15)]">
                         <h1 className="font-semibold text-xl">Bug Reports</h1>
                         <div className="flex gap-2 items-center">
                             <Bug className="h-10 w-10"/>
@@ -26,7 +26,7 @@ const student = [
                         </div>
                     </div>
 
-                     <div className="rounded-lg p-2 flex flex-col justify-center items-center bg-[#00b982] shadow-[0_0_10px_rgba(0,0,0,0.15)]">
+                     <div className="rounded-lg p-2 flex flex-col justify-center items-center bg-green-400 shadow-[0_0_10px_rgba(0,0,0,0.15)]">
                         <h1 className="font-semibold text-xl">Misconduct Reports</h1>
                         <div className="flex gap-2 items-center">
                             <Flag className="h-10 w-10"/>
@@ -34,7 +34,7 @@ const student = [
                         </div>
                     </div>
 
-                     <div className="rounded-lg p-2 flex flex-col justify-center items-center bg-[#00b982] shadow-[0_0_10px_rgba(0,0,0,0.15)]">
+                     <div className="rounded-lg p-2 flex flex-col justify-center items-center bg-green-400 shadow-[0_0_10px_rgba(0,0,0,0.15)]">
                         <h1 className="font-semibold text-xl">Suggestion</h1>
                         <div className="flex gap-2 items-center">
                             <Lightbulb className="h-10 w-10"/>
@@ -43,9 +43,9 @@ const student = [
                     </div>
                 </div>
 
-                <div className="bg-[#adeacb] p-4 border-gray-400 flex gap-4 justify-between">
+                <div className="bg-green-800 p-4 border-gray-400 flex gap-4 justify-between">
                         <div className="flex gap-4 items-center">
-                            <label className="font-semibold text-xl ">Campus</label>
+                            <label className="font-semibold text-xl text-white ">Campus</label>
                             <select
                             className=" bg-white rounded-xl p-2">
                             <option value="">Choose an option</option>
@@ -85,7 +85,7 @@ const student = [
                         </thead>
                         <tbody>
                             {student.map((student) =>
-                            <tr key={student.studentId} className="hover:bg-gray-200">
+                            <tr key={student.studentId} className="hover:bg-gray-400">
                                 <td className="p-2">{student.name}</td>
                                 <td className="p-2">{student.username}</td>
                                 <td className="p-2">{student.reportType}</td>
